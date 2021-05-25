@@ -1,0 +1,1 @@
+In goatoo, there's a list of booleans which is used for if statements. 
