@@ -1,0 +1,1 @@
+Goatoo has a stack that stores numbers from 0 to 255.
